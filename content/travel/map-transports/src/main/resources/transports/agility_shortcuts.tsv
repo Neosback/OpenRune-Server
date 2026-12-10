@@ -338,14 +338,13 @@
 1586 3261 0	1591 3257 0	Climb Rock loc.proudspire_climbing_rocks_dark01_op	45 stat.agility				8
 2400 4402 0	2400 4404 0	Squeeze-past Jutting wall loc.fairy_sc_juttingwall	46 stat.agility				2
 2400 4404 0	2400 4402 0	Squeeze-past Jutting wall loc.fairy_sc_juttingwall	46 stat.agility				2
-3046 10326 0	3048 10336 0	Use Crevice loc.agility_shortcut_icon	46 stat.agility		varbit.lumbridge_med_count=1		6
+3046 10326 0	3048 10336 0	Use Crevice loc.agility_shortcut_icon	46 stat.agility		varbit.wilderness_diary_medium_complete=1		6
 2900 3680 0	2903 3680 0	Climb Rocks loc.asc_troll_mountain_climbrock_4	47 stat.agility
 2903 3680 0	2900 3680 0	Climb Rocks loc.asc_troll_mountain_climbrock_4	47 stat.agility
 2901 3679 0	2903 3680 0	Climb Rocks loc.asc_troll_mountain_climbrock_4	47 stat.agility
 2902 3681 0	2900 3680 0	Climb Rocks loc.asc_troll_mountain_climbrock_4	47 stat.agility
 1465 3128 0	1455 3128 0	Climb Rocks loc.ralos_rise_sc	47 stat.agility				8
 1455 3128 0	1465 3128 0	Climb Rocks loc.ralos_rise_sc	47 stat.agility				8
-2449 3155 0	2444 3165 0	Cross Stepping stone loc.snakeboss_crate	47 stat.agility			varp.regicide_quest=15	5
 2722 3592 0	2722 3596 0	Walk-across Log balance loc.slayer_river_sc_logbalance_3	48 stat.agility				4
 2722 3596 0	2722 3592 0	Walk-across Log balance loc.slayer_river_sc_logbalance_1	48 stat.agility				4
 3246 3179 0	3259 3179 0	Jump-to Broken Raft loc.xbows_raft_tr	48 stat.agility
@@ -736,5 +735,32 @@
 3562 3379 0	3565 3379 0	Jump-over Inconspicuous rocks (master) loc.hh_master005	86 stat.agility		varbit.myq5=138
 3500 9510 2	3506 9505 2	Squeeze-through Crevice loc.kalphite_wall_shortcut	86 stat.agility
 3506 9505 2	3500 9510 2	Squeeze-through Crevice loc.kalphite_wall_shortcut	86 stat.agility
+# Brimhaven Dungeon vine to baby green dragons
+2673 9583 0	2670 9582 2	Climb Vine loc.karam_cavewall_vine_climbable_bottom	87 stat.agility				5
+2670 9583 2	2673 9583 0	Climb Vine loc.karam_cavewall_vine_climbable_top	87 stat.agility				5
 2770 9340 0	2764 9339 0	Squeeze-through Crevice loc.legends_quest_cave_shortcut	96 stat.agility					Legends' Quest
 2764 9339 0	2770 9340 0	Squeeze-through Crevice loc.legends_quest_cave_shortcut	96 stat.agility					Legends' Quest
+
+# The Graveyard
+# shortcut: Endpoints and durations are estimates; verify in-game before upstream submission.
+# Prison of Raeun: fixed platforms and whole sections, without lap-dependent debris tiles.
+# First fixed pillar sequence.
+# First floating-debris section: choose the safe boards for the current lap.
+# shortcut: Debris costs favour direct routes; measure ticks if accurate travel times are needed.
+# Northern wall route bypasses the charged pillar jumps.
+# Western wall route bypasses the charged pillar jumps.
+# Second floating-debris section: choose the safe boards for the current lap.
+# Western quest echo detour.
+# Fixed charged pillars: only the floating-debris sections change each lap.
+# Ghostly sail fabric detour: shadow-realm visibility must be active.
+# Eastern echo detours: captured platform jumps.
+# Wyrmscraig
+# shortcut: landing tiles inferred from the cache layout and durations estimated; confirm in game.
+2550 2209 0	2554 2209 0	Climb Rocks loc.wyrmscraig_cliff_shortcut_top_vis	54 stat.agility		varbit.wyrmscraig_cliff_shortcut=1		5
+2554 2209 0	2550 2209 0	Climb Rocks loc.wyrmscraig_cliff_shortcut_bottom	54 stat.agility		varbit.wyrmscraig_cliff_shortcut=1		5
+2584 2279 0	2584 2286 0	Cross Basalt stepping stone loc.wyrmscraig_stepping_stone_1	58 stat.agility				3
+2584 2286 0	2584 2279 0	Cross Basalt stepping stone loc.wyrmscraig_stepping_stone_1	58 stat.agility				3
+2565 2217 0	2565 2221 0	Cross Slippery basalt stepping stone loc.wyrmscraig_stepping_stone_3	62 stat.agility				2
+2565 2221 0	2565 2217 0	Cross Slippery basalt stepping stone loc.wyrmscraig_stepping_stone_3	62 stat.agility				2
+2614 2246 0	2614 2250 0	Cross Extra slippery basalt stepping stone loc.wyrmscraig_stepping_stone_2	72 stat.agility				2
+2614 2250 0	2614 2246 0	Cross Extra slippery basalt stepping stone loc.wyrmscraig_stepping_stone_2	72 stat.agility				2
